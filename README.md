@@ -4,12 +4,10 @@ Turn a short lesson idea into a 2-minute cartoon lesson video for children — w
 
 **Main language: Urdu** (narration, dialogue, and subtitles), with an English version produced by the same pipeline.
 
-![16 scene images](output/scenes_grid.png)
-
 ## Demo
 
-- Urdu version: [`output/final_video_urdu.mp4`](output/final_video_urdu.mp4) — 123.05 seconds (2:03), 1280×720, 24 fps
-- English version: [`output/final_video_english.mp4`](output/final_video_english.mp4) — 123.18 seconds (2:03), 1280×720, 24 fps
+- Urdu version: [`final_video_urdu.mp4`](final_video_urdu.mp4) — 123.05 seconds (2:03), 1280×720, 24 fps
+- English version: produced by the same pipeline (`LANGUAGE = "en"`), but not included in this repository due to file size.
 
 ### Example lesson
 
