@@ -1,0 +1,8 @@
+edge-tts
+gTTS
+arabic-reshaper
+python-bidi
+Pillow
+numpy
+# system: ffmpeg, Noto Nastaliq Urdu font (bundled NotoNastaliqUrdu.ttf)
+# optional image models (not required, fallback used): diffusers transformers torch accelerate moviepy opencv-python librosa rembg

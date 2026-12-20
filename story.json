@@ -1,0 +1,192 @@
+{
+  "topic": "ایک چھوٹی ہتھنی ایلی سیکھتی ہے کہ اگر ہم کوشش کرتے رہیں اور ہار نہ مانیں تو مشکل کام بھی کر سکتے ہیں۔",
+  "language": "en",
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "راوی",
+      "narration_urdu": "ایک خوبصورت جنگل میں ایلی نام کی چھوٹی ہتھنی رہتی تھی۔ وہ کھیلنا، ہنسنا اور نئی چیزیں سیکھنا بہت پسند کرتی تھی۔",
+      "lesson_urdu": "سیکھنے کا شوق اچھی عادت ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes smiling and waving her trunk in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, morning sunshine, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_1.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 2,
+      "speaker": "راوی",
+      "narration_urdu": "ایک دن ایلی نے آم کے درخت پر بڑے بڑے پکے آم دیکھے۔ اس کا دل چاہا کہ وہ خود آم توڑ کر کھائے۔",
+      "lesson_urdu": "اپنا مقصد صاف رکھو۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes looking up excitedly at ripe mangoes hanging high on a big mango tree in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_2.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 3,
+      "speaker": "ایلی",
+      "narration_urdu": "واہ! یہ آم کتنے مزے کے لگ رہے ہیں۔ میں اپنی سونڈ سے ایک آم ضرور توڑوں گی، بس دیکھتے جاؤ!",
+      "lesson_urdu": "خود پر بھروسا رکھو۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes stretching her trunk up toward a mango, determined happy face, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_3.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 4,
+      "speaker": "راوی",
+      "narration_urdu": "ایلی نے سونڈ اوپر کی، مگر آم بہت اونچا تھا۔ وہ اچھلی، پھر بھی آم اس کے ہاتھ نہ آیا۔",
+      "lesson_urdu": "پہلی کوشش میں ناکامی عام بات ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes jumping up trying to reach a high mango, trunk stretched, mango just out of reach, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_4.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 5,
+      "speaker": "چلبلّی",
+      "narration_urdu": "ایلی، تم سے یہ نہیں ہوگا! آم بہت اونچا ہے اور تم بہت چھوٹی ہو۔ چھوڑ دو اس کوشش کو!",
+      "lesson_urdu": "دوسروں کی بات سے دل نہ ہارو۔",
+      "image_prompt": "Chulbuli, a cheerful small yellow bird with orange cheeks and a tiny blue scarf flying near Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes who looks a little sad under the mango tree in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_5.png",
+      "characters": [
+        "ellie",
+        "chulbuli"
+      ]
+    },
+    {
+      "scene": 6,
+      "speaker": "ایلی",
+      "narration_urdu": "نہیں چلبلّی، میں ہار نہیں مانوں گی۔ اگر میں کوشش کرتی رہوں تو ایک دن ضرور کامیاب ہوں گی۔",
+      "lesson_urdu": "ہار نہ ماننا کامیابی کی کنجی ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes standing brave and determined, trunk raised, Chulbuli, a cheerful small yellow bird with orange cheeks and a tiny blue scarf watching surprised, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_6.png",
+      "characters": [
+        "ellie",
+        "chulbuli"
+      ]
+    },
+    {
+      "scene": 7,
+      "speaker": "راوی",
+      "narration_urdu": "ایلی نے ایک بڑا پتھر دھکیلا اور اس پر چڑھ گئی۔ مگر پتھر ہلا اور وہ دھپ سے نیچے گر گئی۔",
+      "lesson_urdu": "گر کر اٹھنا بھی سیکھنا ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes sitting on soft grass after slipping off a big round rock, surprised but unhurt, mangoes above, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_7.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 8,
+      "speaker": "ایلی",
+      "narration_urdu": "اوہ! میں گر گئی، مگر مجھے چوٹ نہیں لگی۔ کوئی بات نہیں، میں کوئی اور طریقہ سوچوں گی۔",
+      "lesson_urdu": "غلطی سے نیا طریقہ سیکھو۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes getting up smiling bravely beside the rock, thinking pose with trunk on chin, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_8.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 9,
+      "speaker": "بھولو",
+      "narration_urdu": "بیٹی ایلی، مشکل کام ایک ہی کوشش سے نہیں ہوتا۔ آہستہ آہستہ، قدم بہ قدم آگے بڑھو، یہی اصل راز ہے۔",
+      "lesson_urdu": "قدم بہ قدم آگے بڑھو۔",
+      "image_prompt": "Bholu, a wise old green tortoise with round glasses and a brown patterned shell kindly talking to Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes under the mango tree in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_9.png",
+      "characters": [
+        "ellie",
+        "bholu"
+      ]
+    },
+    {
+      "scene": 10,
+      "speaker": "بھولو",
+      "narration_urdu": "دیکھو، پہلے چھوٹے پتھر رکھو، پھر بڑے۔ اس طرح تمہاری سیڑھی بنے گی اور تم اوپر پہنچ جاؤ گی۔",
+      "lesson_urdu": "اچھا منصوبہ کام آسان کرتا ہے۔",
+      "image_prompt": "Bholu, a wise old green tortoise with round glasses and a brown patterned shell pointing at small and big stones arranged like steps, Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes listening happily, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_10.png",
+      "characters": [
+        "ellie",
+        "bholu"
+      ]
+    },
+    {
+      "scene": 11,
+      "speaker": "راوی",
+      "narration_urdu": "ایلی نے بھولو کی بات مانی۔ اس نے ایک ایک کر کے پتھر رکھے اور مضبوط سیڑھی بنائی۔",
+      "lesson_urdu": "بڑوں کی بات سننا فائدہ دیتا ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes carefully placing stones to build steps under the mango tree, Bholu, a wise old green tortoise with round glasses and a brown patterned shell watching, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_11.png",
+      "characters": [
+        "ellie",
+        "bholu"
+      ]
+    },
+    {
+      "scene": 12,
+      "speaker": "چلبلّی",
+      "narration_urdu": "واہ ایلی! تم نے تو کمال کر دیا۔ میں بھی تمہاری مدد کروں گی، یہ چھوٹا پتھر میں لاتی ہوں!",
+      "lesson_urdu": "مل کر کام کرنا آسان ہوتا ہے۔",
+      "image_prompt": "Chulbuli, a cheerful small yellow bird with orange cheeks and a tiny blue scarf carrying a tiny pebble in her beak helping Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes build stone steps in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_12.png",
+      "characters": [
+        "ellie",
+        "chulbuli"
+      ]
+    },
+    {
+      "scene": 13,
+      "speaker": "راوی",
+      "narration_urdu": "اب ایلی آہستہ آہستہ سیڑھی پر چڑھی۔ ایک قدم، دو قدم، تین قدم، اور آم اس کے قریب آ گیا۔",
+      "lesson_urdu": "صبر سے منزل قریب آتی ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes climbing stone steps carefully toward a ripe mango, trunk reaching out, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_13.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 14,
+      "speaker": "ایلی",
+      "narration_urdu": "میں نے کر دکھایا! دیکھو، آم میرے ہاتھ میں ہے۔ کوشش کرتے رہنے سے مشکل کام بھی ہو جاتا ہے!",
+      "lesson_urdu": "کوشش رنگ لاتی ہے۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes proudly holding a big ripe mango in her trunk on top of stone steps, celebrating, in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_14.png",
+      "characters": [
+        "ellie"
+      ]
+    },
+    {
+      "scene": 15,
+      "speaker": "راوی",
+      "narration_urdu": "آج کا سبق یہ ہے: ہار نہ مانو، قدم بہ قدم کوشش کرو، اور بڑوں کی اچھی بات ضرور سنو۔",
+      "lesson_urdu": "آج کا سبق یاد رکھو۔",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes sharing mango slices with Bholu, a wise old green tortoise with round glasses and a brown patterned shell and Chulbuli, a cheerful small yellow bird with orange cheeks and a tiny blue scarf sitting together happily in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_15.png",
+      "characters": [
+        "ellie",
+        "bholu",
+        "chulbuli"
+      ]
+    },
+    {
+      "scene": 16,
+      "speaker": "ایلی",
+      "narration_urdu": "دوستو، اب آپ بتائیں: آپ کس چیز کی کوشش کرتے رہیں گے؟ یاد رکھیں، کوشش کرنے والوں کی کبھی ہار نہیں ہوتی!",
+      "lesson_urdu": "آپ کس چیز کی کوشش کرتے رہیں گے؟",
+      "image_prompt": "Ellie, a cute little baby elephant with soft grey skin, big round ears, a tiny pink bow on her head, and big friendly eyes waving goodbye to the viewer with Bholu, a wise old green tortoise with round glasses and a brown patterned shell and Chulbuli, a cheerful small yellow bird with orange cheeks and a tiny blue scarf beside her, sunset in a sunny green jungle clearing with a big mango tree, a small blue pond, and colorful flowers, flat-color 2D children's book cartoon style, bright cheerful colors, clean shapes, no text, no words, no watermark, child-safe, not scary",
+      "image": "scenes/scene_16.png",
+      "characters": [
+        "ellie",
+        "bholu",
+        "chulbuli"
+      ]
+    }
+  ]
+}

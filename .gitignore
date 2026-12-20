@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+clips/
+audio/raw_*.mp3
+audio/voice_*.wav
+audio/test.mp3
+scenes_raw/
+output/frame_*.png
+output/subtitle_test.png
+output/instagram_reel_urdu.mp4
+output/linkedin_video_urdu.mp4
